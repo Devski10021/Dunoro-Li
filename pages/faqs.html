@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DineroLi</title>
+    <link rel="stylesheet" href="./../styles/faqs.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo"><a href="./index.html">DineroLi</a></h2>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./../index.html" class="nav-link active">Home</a></li>
+          <li><a href="./../pages/about.html">About</a></li>
+          <li><a href="./../pages/preskitun.html">Press Kit</a></li>
+          <li><a href="./../pages/faqs.html">FAQ</a></li>
+          <li><a href="./../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="cn-btn">Contact Us</button>
+    </header>
+
+    <section class="faqs">
+      <div class="faq-item">
+        <div class="faq-question">
+          <h1>FAQs</h1>
+          <span>How secure is my financial data?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            We prioritize the security and confidentiality of your financial
+          </p>
+          <p>information. DineroLi employs advanced encryption technologies</p>
+          <p>to safeguard your data and ensure secure transactions.</p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>Is DineroLi available on multiple devices?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Yes, DineroLi is compatible with a wide range of devices, including
+          </p>
+          <p>
+            smartphones, tablets, and desktop computers. You can access your
+          </p>
+          <p>financial information seamlessly across all your devices.</p>
+        </div>
+      </div>
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span> Can I sync my bank accounts with DineroLi?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            DineroLi allows you to securely link your bank accounts for
+            automated
+          </p>
+          <p>
+            transaction syncing. This feature enables you to view all your
+            financial
+          </p>
+          <p>data in one place, making it easier to manage your finances.</p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span> How can DineroLi help me save money?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            We prioritize the security and confidentiality of your financial
+          </p>
+          <p>information. DineroLi employs advanced encryption technologies</p>
+          <p>to safeguard your data and ensure secure transactions.</p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span> What customer support options does DineroLi offer?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            Yes, DineroLi is compatible with a wide range of devices, including
+          </p>
+          <p>
+            smartphones, tablets, and desktop computers. You can access your
+          </p>
+          <p>financial information seamlessly across all your devices.</p>
+        </div>
+      </div>
+
+      <div class="underline"></div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span> Is DineroLi free to use?</span>
+        </div>
+        <div class="faq-answer">
+          <p>
+            DineroLi allows you to securely link your bank accounts for
+            automated
+          </p>
+          <p>
+            transaction syncing. This feature enables you to view all your
+            financial
+          </p>
+          <p>financial information seamlessly across all your devices.</p>
+        </div>
+      </div>
+      <div class="underline"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="left">
+        <h1>DineroLi</h1>
+        <div class="span">
+          <span>123-456-7890</span>
+          <span>info@mysite.com</span>
+        </div>
+        <div class="dw">
+          <span class="dw-tx">500 Terry Francine St. San</span>
+          <span class="dw-tx">Francisco, CA 94158</span>
+        </div>
+        <div class="footer-actions">
+          <button class="fo-btn">Book a Demo</button>
+          <div class="fo-bt">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Accessibility Statement</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <h2>Subscribe to Our Newsletter</h2>
+        <input type="email" id="email" required />
+        <label class="em" for="email">Email *</label>
+        <div class="checkbox">
+          <input
+            type="checkbox"
+            id="myCheckbox"
+            name="myCheckbox"
+            value="yes"
+          />
+          <label for="myCheckbox">
+            Yes, subscribe me to your newsletter.*</label
+          >
+        </div>
+        <button class="reg-btn">Submit</button>
+        <div class="footer-cp">
+          <p>&copy; 2035 by DineroLi. Powered and secured by Wix</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("show");
+      }
+
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector(".navbar").classList.remove("show");
+        });
+      });
+    </script>
+  </body>
+</html>

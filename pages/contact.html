@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DineroLi</title>
+    <link rel="stylesheet" href="./../styles/contact.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="logo"><a href="./index.html">DineroLi</a></h2>
+      <div class="burger" onclick="toggleMenu()">☰</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="./../index.html" class="nav-link active">Home</a></li>
+          <li><a href="./../pages/about.html">About</a></li>
+          <li><a href="./../pages/preskitun.html">Press Kit</a></li>
+          <li><a href="./../pages/faqs.html">FAQ</a></li>
+          <li><a href="./../pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="cn-btn">Contact Us</button>
+    </header>
+
+    <section class="contact-form">
+      <div class="c-t">
+        <h2>Get in Touch</h2>
+        <p>
+          Have a question or need assistance? Feel free to reach out to us
+          through the contact form below. We'll get back to you as soon as
+          possible.
+        </p>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="first-name">First name*</label>
+          <input type="text" id="first-name" name="first-name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="last-name">Last name*</label>
+          <input type="text" id="last-name" name="last-name" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email*</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="title">Title*</label>
+        <input type="text" id="title" name="title" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit</button>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <div class="logo">DineroLi</div>
+        <div class="contact-info">
+          <p>123-456-7890</p>
+          <p>info@mysite.com</p>
+          <p>500 Terry Francine St. San Francisco, CA 94158</p>
+        </div>
+
+        <div class="legal-links">
+          <button class="footer-btn">Book a Demo</button>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Accessibility Statement</a>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h3>Subscribe to Our Newsletter</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email *" required />
+          <div class="checkbox-group">
+            <input type="checkbox" id="newsletter-consent" required />
+            <label for="newsletter-consent"
+              >Yes, subscribe me to your newsletter.*</label
+            >
+          </div>
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2035 by DineroLi. Powered and secured by Wix</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const navbar = document.querySelector(".navbar");
+        navbar.classList.toggle("show");
+      }
+
+      // დახურეთ მენიუ ბმულზე დაჭერისას
+      document.querySelectorAll(".navbar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelector(".navbar").classList.remove("show");
+        });
+      });
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
